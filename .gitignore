@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+.venv/
+
+# OpenFOAM run output
+templates/*/0/
+templates/*/[1-9]*/
+templates/*/0.[0-9]*/
+processor*/
+postProcessing/
+**/constant/polyMesh/
+log.*
+*.foam
+residuals.png
